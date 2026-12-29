@@ -1,1 +1,1 @@
-export const headline = 'Fresh bread every morning'
+export const headline = 'Now open on Sundays'
