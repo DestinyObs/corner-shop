@@ -1,0 +1,14 @@
+* { box-sizing: border-box; margin: 0; }
+body { background: #ffd23f; color: #17261c; font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif; }
+main { min-height: 100svh; display: flex; flex-direction: column; }
+.awning { height: clamp(56px, 11vh, 96px); background: repeating-linear-gradient(90deg, #d8321f 0 64px, #fff 64px 128px);
+  mask: radial-gradient(32px at 32px calc(100% - 32px), #000 98%, #0000) 0 0 / 64px 100%, linear-gradient(#000 0 0) 0 0 / 100% calc(100% - 32px) no-repeat; }
+header { flex: 1; display: grid; align-content: center; gap: 14px; padding: 28px clamp(24px, 6vw, 88px); }
+.name { font-size: 24px; font-weight: 700; }
+h1 { max-width: 13ch; font-size: clamp(56px, 9vw, 124px); font-weight: 800; line-height: .95; letter-spacing: -.035em; text-wrap: balance; }
+.hours { font-size: 22px; }
+.shelf { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0 clamp(24px, 6vw, 88px) 20px; background: linear-gradient(#0000 0 calc(100% - 14px), #17261c 0); }
+.shelf li { display: grid; grid-template-columns: auto 1fr; align-items: end; column-gap: 16px; padding-bottom: 14px; font-size: 22px; }
+.shelf svg { grid-row: span 2; width: clamp(72px, 9vw, 116px); display: block; }
+.shelf span { align-self: end; } .shelf b { align-self: start; font-weight: 700; }
+@media (max-width: 900px) { .shelf { grid-template-columns: 1fr 1fr; row-gap: 20px; } .shelf li { font-size: 20px; column-gap: 12px; } }
